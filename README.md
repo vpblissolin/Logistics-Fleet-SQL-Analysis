@@ -11,7 +11,7 @@ This project demonstrates end-to-end database schema design and analytical query
 
 An exploratory SQL analysis of a trucking and logistics database built in **PostgreSQL** to evaluate driver retention, fleet readiness, and on-time delivery performance.
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Database:** PostgreSQL
 * **Tools:** VS Code (SQLTools), pgAdmin 4, Git/GitHub
 
